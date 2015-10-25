@@ -6,7 +6,7 @@ The ''Social Identity Mapping Tool'' is a prototype developed as
 part of [http://healthhack.com.au/ Health Hack 2015] at the
 Melbourne site.
 
-= Team Members =
+= Team members =
 
 * Ramez Bathish (Problem owner)
 * Tim Osborn
@@ -25,11 +25,9 @@ Melbourne site.
 * [https://github.com/Turning-Point/Social-Identity-Mapping-Tool/wiki Githib Wiki] ''(This page)''
 * [https://trello.com/b/IMJ3rWZX/social-identity-mapping-tool Trello Page]
 
-= Project =
+= Project background =
 
 '''Mapping social relationships, alcohol and drug use and other risky behaviours.'''
-
-== Background ==
 
 Ramez is a social-science researcher working for Monash
 University at Turning Point Alcohol and Drug Centre.  He's
@@ -77,7 +75,7 @@ One of the exciting things about this tool is broad
 functionality. While this tool is currently being used in an AOD
 setting, this intervention could be adapted to apply to any
 range of risky behaviours for use by clinicians and consumers
-alike (smoking, gambling etc.).
+alike (smoking, gambling, etc.).
 
 = Health Hack work =
 
