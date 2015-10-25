@@ -7,7 +7,7 @@ part of [http://healthhack.com.au/ Health Hack 2015] at the
 Melbourne site.
 
 = Team Members =
-* Ramez Bathish
+* Ramez Bathish (Problem owner)
 * Tim Osborn
 * Antt
 * Andy Kitchen
@@ -29,7 +29,6 @@ Melbourne site.
 '''Mapping social relationships, alcohol and drug use and other risky behaviours.'''
 
 == Background ==
-
 
 Ramez is a social-science researcher working for Monash
 University at Turning Point Alcohol and Drug Centre.  He's
@@ -55,8 +54,6 @@ currently piloting at a range of alcohol and other drug (AOD)
 rehabs across Australia, which we’d like to develop into a tool
 for mobile devices.
 
-== The Problem ==
-
 The current paper-based tool uses sticky notes, stickers and
 markers to enable people to map out their social group
 memberships and patterns of alcohol and drug use.  This visual
@@ -64,14 +61,48 @@ method can simplify an often complex reality enabling people to
 better understand how their substance use impacts their social
 lives and vice versa.
 
-== The Solution ==
+In the longer term, we would like to develop a prototype of an
+interactive digital visual platform that allows people to audit,
+visualise and map their social relationships and substance use.
 
-We are looking to develop an open-source prototype of this tool,
+While primarily this will be a tool to assist people to account
+for the way social and environmental contexts affect their lives
+(and in particular their AOD use), this tool could also provide
+a platform for data collection and help answer research
+questions about the link between social connectedness,
+problematic substance use and health and wellbeing.
+
+One of the exciting things about this tool is broad
+functionality. While this tool is currently being used in an AOD
+setting, this intervention could be adapted to apply to any
+range of risky behaviours for use by clinicians and consumers
+alike (smoking, gambling etc.).
+
+== Health Hack work ==
+
+At Health Hack this year, we are developing an open-source
+web-based prototype of this tool.  While developing a working
+prototype is an ambitious goal for a weekend, at its heart this
+is a simple tool, with four variables required per group.
+
+We are really excited by the prospect of developing an
+open-source tool that would provide a platform for people to
+affect positive change in their lives and increase health and
+wellbeing, while simultaneously leading to improvements in
+understanding about the link between social connectedness,
+problematic substance use and health and wellbeing.
+
+= Stuff parked here =
+
+''Cut from Ramez's proposal, probably not really needed within
+the modest scope of this wiki page.''
+
+We eagerly look forward to the opportunity to pursue this new
+e-health and research platform.  In particular,
+
 as an app for mobile devices or interactive website, focusing on
-intuitive interaction and useful data visualisation.  While
-developing a working prototype is an ambitious goal for a
-weekend, at its heart this is a simple tool, with four variables
-required per group.
+intuitive interaction and useful data visualisation.
+
 
 One of the exciting things about this tool is broad
 functionality. While this tool is currently being used in an AOD
@@ -123,11 +154,3 @@ understand the complex relationship between their social lives
 and their AOD use, which could be used as an intervention to
 empower them to make more informed choices about their lives.
 
-We eagerly look forward to the opportunity to pursue this new
-e-health and research platform.  In particular, we are really
-excited by the prospect developing an open-source tool that
-would provide a platform for people to affect positive change in
-their lives and increase health and wellbeing while
-simultaneously leading to improvements in understanding about
-the link between social connectedness, problematic substance use
-and health and wellbeing.
