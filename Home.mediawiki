@@ -1,0 +1,26 @@
+Welcome to the Social-Identity-Mapping-Tool wiki!
+
+= Background =
+
+The ''Social Identity Mapping Tool'' is developed as part of
+[http://healthhack.com.au/ Health Hack 2015] at the Melbourne site.
+
+= Team Members =
+* Ramez Bathish
+* Tim Osborn
+* Antt
+* Max Craigie
+* Andy Kitchen
+* Les Kitchen
+* Brad
+* Jess
+* Michelle
+
+= Project =
+
+= Links =
+
+* [https://trello.com/b/IMJ3rWZX/social-identity-mapping-tool Trello Page]
+* [foo Github Page]
+* [foo Githib Wiki]
+* [http://healthhack.com.au/ Health Hack]
