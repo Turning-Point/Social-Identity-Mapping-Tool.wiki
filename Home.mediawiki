@@ -31,28 +31,28 @@ Melbourne site.
 == Background ==
 
 
-Ramez is a social scientist working for Monash University at
-Turning Point Alcohol and Drug Centre.  He's currently working
-on a national research project (SONAR) about how social
-connectedness impacts recovery prospects among people with
-alcohol and drug problems.  Part of that project has been the
-development of a novel paper-based mapping intervention for use
-in AOD (Alcohol and Other Drugs) rehabs which ultimately they're
-hoping to develop into an interactive digital tool (for mobile
-devices or web).
+Ramez is a social-science researcher working for Monash
+University at Turning Point Alcohol and Drug Centre.  He's
+currently working on a national research project (SONAR) about
+how social connectedness impacts recovery prospects among people
+with alcohol and drug problems.  Part of that project has been
+the development of a novel paper-based mapping intervention for
+use in AOD (Alcohol and Other Drugs) rehabs which ultimately
+they're hoping to develop into an interactive digital tool (for
+mobile devices or web).
 
 The reason they’re looking at the link between social
 connectedness and AOD use is because social relationships can
-have a powerful effect on our health and wellbeing However these
+have a powerful effect on our health and wellbeing.  However, these
 effects are typically complex: Social relationships can either
 heal or harm, (or they can do both or neither).  For instance
 research has shown that adding one friend to your social network
-confers similar benefits to stopping smoking exceeding other
+confers similar benefits to stopping smoking, exceeding other
 well-established risk factors including obesity and physical
-inactivity.  Using this ‘social cure’ paradigm we have a
-developed novel social relationship mapping intervention we are
+inactivity.  Using this ‘social cure’ paradigm we have
+developed a novel social relationship mapping intervention we are
 currently piloting at a range of alcohol and other drug (AOD)
-rehabs across Australia which we’d like to develop into a tool
+rehabs across Australia, which we’d like to develop into a tool
 for mobile devices.
 
 == The Problem ==
@@ -66,22 +66,18 @@ lives and vice versa.
 
 == The Solution ==
 
-We are looking to develop a prototype of this tool, as an app for mobile devices or interactive website, focusing on intuitive interaction and useful data visualisation.
-While developing a working prototype is an ambitious goal for a weekend, at its heart this is a simple tool, with 4 variables required per group
-One of the exciting things about this tool is broad functionality. While this tool is currently being used in an AOD setting, this intervention could be adapted to apply to any range of risky behaviours  for use by clinicians and consumers alike (smoking, gambling etc. ).  
+We are looking to develop an open-source prototype of this tool,
+as an app for mobile devices or interactive website, focusing on
+intuitive interaction and useful data visualisation.  While
+developing a working prototype is an ambitious goal for a
+weekend, at its heart this is a simple tool, with four variables
+required per group.
 
-== People that could help ==
-At its core there are 2 problems we have. 
-
-# A data visualisation problem
-# A development problem 
-
-We are looking to collaborate with data visualisation experts
-and developers who like us are excited by this opportunity to
-create a novel open-source intervention that would allow people
-to visualise their social relationships and provide a platform
-to empower them to better understand their lives and improve
-their health and wellbeing.
+One of the exciting things about this tool is broad
+functionality. While this tool is currently being used in an AOD
+setting, this intervention could be adapted to apply to any
+range of risky behaviours for use by clinicians and consumers
+alike (smoking, gambling etc.).
 
 == The problem ==
 
