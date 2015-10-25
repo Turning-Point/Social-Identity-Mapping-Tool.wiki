@@ -8,7 +8,7 @@ risky behaviours, developed as part of
 [http://healthhack.com.au/ Health Hack 2015] at the Melbourne
 site.
 
-= Team members =
+= Team SONAR members =
 
 * Ramez Bathish (Problem owner)
 * Tim Osborn
