@@ -1,9 +1,10 @@
 Welcome to the Social-Identity-Mapping-Tool wiki!
 
-= Background =
+= What it is =
 
-The ''Social Identity Mapping Tool'' is developed as part of
-[http://healthhack.com.au/ Health Hack 2015] at the Melbourne site.
+The ''Social Identity Mapping Tool'' is a prototype developed as
+part of [http://healthhack.com.au/ Health Hack 2015] at the
+Melbourne site.
 
 = Team Members =
 * Ramez Bathish
@@ -16,8 +17,6 @@ The ''Social Identity Mapping Tool'' is developed as part of
 * Jess
 * Michelle
 
-= Project =
-
 = Links =
 
 * [https://trello.com/b/IMJ3rWZX/social-identity-mapping-tool Trello Page]
@@ -25,51 +24,114 @@ The ''Social Identity Mapping Tool'' is developed as part of
 * [foo Githib Wiki]
 * [http://healthhack.com.au/ Health Hack]
 
-= Slab of text grabbed from Ramez's proposal =
+= Project =
 
-''to be worked in''
+'''Mapping social relationships, alcohol and drug use and other risky behaviours.'''
 
-Mapping social relationships, alcohol and drug use and other risky behaviours. 
+== Background ==
 
-Who are we?
-Hi I’m Ramez Hi I’m Ramez, I’m a social scientist working for Monash Uni at Turning Point Alcohol and Drug Centre.  
-I’m currently working on a national research project (SONAR) about how social connectedness impacts recovery prospects among people with alcohol and drug problems.
-Part of our project has been the development of a novel paper-based mapping intervention for use in AOD rehabs which ultimately we’re hoping to develop into an interactive digital tool (for mobile devices or web). 
-Background
-The reason we’re looking at the link between social connectedness and AOD use is because social relationships can have a powerful effect on our health and wellbeing 
-However these effects are typically complex: 
-Social relationships  can either heal or harm, (or they can do both or neither).
-For instance research has shown that adding one friend to your social network confers similar benefits to stopping smoking exceeding other well-established risk factors including obesity and physical inactivity.
-Using this ‘social cure’ paradigm we have a developed novel social relationship mapping intervention we are currently piloting at a range of alcohol and other drug (AOD) rehabs across Australia which we’d like to develop into a tool for mobile devices.  
-The Problem
-Our current paper-based tool uses sticky notes, stickers and markers to enable people to map out their social group memberships and patterns of alcohol and drug use.  
-This visual method can simplify an often complex reality enabling people to better understand how their substance use impacts their social lives and vice versa.  
-The Solution
+
+Ramez is a social scientist working for Monash University at
+Turning Point Alcohol and Drug Centre.  He's currently working
+on a national research project (SONAR) about how social
+connectedness impacts recovery prospects among people with
+alcohol and drug problems.  Part of that project has been the
+development of a novel paper-based mapping intervention for use
+in AOD (Alcohol and Other Drugs) rehabs which ultimately they're
+hoping to develop into an interactive digital tool (for mobile
+devices or web).
+
+The reason they’re looking at the link between social
+connectedness and AOD use is because social relationships can
+have a powerful effect on our health and wellbeing However these
+effects are typically complex: Social relationships can either
+heal or harm, (or they can do both or neither).  For instance
+research has shown that adding one friend to your social network
+confers similar benefits to stopping smoking exceeding other
+well-established risk factors including obesity and physical
+inactivity.  Using this ‘social cure’ paradigm we have a
+developed novel social relationship mapping intervention we are
+currently piloting at a range of alcohol and other drug (AOD)
+rehabs across Australia which we’d like to develop into a tool
+for mobile devices.
+
+== The Problem ==
+
+The current paper-based tool uses sticky notes, stickers and
+markers to enable people to map out their social group
+memberships and patterns of alcohol and drug use.  This visual
+method can simplify an often complex reality enabling people to
+better understand how their substance use impacts their social
+lives and vice versa.
+
+== The Solution ==
+
 We are looking to develop a prototype of this tool, as an app for mobile devices or interactive website, focusing on intuitive interaction and useful data visualisation.
 While developing a working prototype is an ambitious goal for a weekend, at its heart this is a simple tool, with 4 variables required per group
 One of the exciting things about this tool is broad functionality. While this tool is currently being used in an AOD setting, this intervention could be adapted to apply to any range of risky behaviours  for use by clinicians and consumers alike (smoking, gambling etc. ).  
-People that could help
-At its core there are 2 problems we have. 
-1. A data visualisation problem
-2. A development problem 
-We are looking to collaborate with data visualisation experts and developers who like us are excited by this opportunity to create a novel open-source intervention that would allow people to visualise their social relationships and provide a platform to empower them to better understand their lives and improve their health and wellbeing.
 
-The problem
-Develop a prototype of an interactive digital visual platform that allows people to audit, visualise and map their social relationships and substance use.
-While primarily this will be a tool to assist people to account for the way social and environmental contexts affect their lives (and in particular their AOD use), this tool could also provide a platform for data collection and help answer research questions about the link between social connectedness, problematic substance use and health and wellbeing.
-We are a group of researchers in psychology, criminology, alcohol and drug studies and neuroscience working on a national research project about how social connectedness impacts recovery prospects among people with alcohol and drug problems. 
-We’d like to prototype a data visualisation methodology / platform to assist people to audit / visualise their social relationships and alcohol and other drug (AOD) use which could dovetail with our current work.  
-While this is an ambitious goal, at its heart this is a simple but potentially powerful idea and we are hopeful that this work will result in the development of an app for mobile devices and/or a website for use by clinicians and consumers alike. 
-The tool we have in mind would log the user’s:
-   - Social relationships and group membership
-   - Personal AOD use
-   - AOD use among social network
-These data would be used to create a visual representation (a map) of the user’s social world with an overlay showing the location, intensity and type of AOD use (or other risky behaviours).
-In short, we’re seeking to create a novel visualisation / mapping tool to allow app users to better account for and understand the complex relationship between their social lives and their AOD use, which could be used as an intervention to empower them to make more informed choices about their lives.
-We eagerly look forward to the opportunity to pursue this new e-health and research platform.
-In particular, we are really excited by the prospect developing
-an open-source tool that would provide a platform for people to
-affect positive change in their lives and increase health and
-wellbeing while simultaneously leading to improvements in
-understanding about the link between social connectedness,
+== People that could help ==
+At its core there are 2 problems we have. 
+
+# A data visualisation problem
+# A development problem 
+
+We are looking to collaborate with data visualisation experts
+and developers who like us are excited by this opportunity to
+create a novel open-source intervention that would allow people
+to visualise their social relationships and provide a platform
+to empower them to better understand their lives and improve
+their health and wellbeing.
+
+== The problem ==
+
+Develop a prototype of an interactive digital visual platform
+that allows people to audit, visualise and map their social
+relationships and substance use.
+
+While primarily this will be a tool to assist people to account
+for the way social and environmental contexts affect their lives
+(and in particular their AOD use), this tool could also provide
+a platform for data collection and help answer research
+questions about the link between social connectedness,
 problematic substance use and health and wellbeing.
+
+We are a group of researchers in psychology, criminology,
+alcohol and drug studies and neuroscience working on a national
+research project about how social connectedness impacts recovery
+prospects among people with alcohol and drug problems.
+
+We’d like to prototype a data visualisation methodology /
+platform to assist people to audit / visualise their social
+relationships and alcohol and other drug (AOD) use which could
+dovetail with our current work.
+
+While this is an ambitious goal, at its heart this is a simple
+but potentially powerful idea and we are hopeful that this work
+will result in the development of an app for mobile devices
+and/or a website for use by clinicians and consumers alike.
+
+The tool we have in mind would log the user’s:
+* Social relationships and group membership
+* Personal AOD use
+* AOD use among social network
+
+These data would be used to create a visual representation (a
+map) of the user’s social world with an overlay showing the
+location, intensity and type of AOD use (or other risky
+behaviours).
+
+In short, we’re seeking to create a novel visualisation /
+mapping tool to allow app users to better account for and
+understand the complex relationship between their social lives
+and their AOD use, which could be used as an intervention to
+empower them to make more informed choices about their lives.
+
+We eagerly look forward to the opportunity to pursue this new
+e-health and research platform.  In particular, we are really
+excited by the prospect developing an open-source tool that
+would provide a platform for people to affect positive change in
+their lives and increase health and wellbeing while
+simultaneously leading to improvements in understanding about
+the link between social connectedness, problematic substance use
+and health and wellbeing.
