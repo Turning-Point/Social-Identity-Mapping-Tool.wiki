@@ -21,8 +21,7 @@ Melbourne site.
 
 * [https://trello.com/b/IMJ3rWZX/social-identity-mapping-tool Trello Page]
 * [https://github.com/Turning-Point/Social-Identity-Mapping-Tool Github Project Page]
-* [https://github.com/Turning-Point/Social-Identity-Mapping-Tool/wiki Githib Wiki]
-  ''(This page)''
+* [https://github.com/Turning-Point/Social-Identity-Mapping-Tool/wiki Githib Wiki] ''(This page)''
 * [http://healthhack.com.au/ Health Hack]
 
 = Project =
