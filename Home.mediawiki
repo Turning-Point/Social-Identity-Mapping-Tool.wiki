@@ -7,6 +7,7 @@ part of [http://healthhack.com.au/ Health Hack 2015] at the
 Melbourne site.
 
 = Team Members =
+
 * Ramez Bathish (Problem owner)
 * Tim Osborn
 * Antt
@@ -19,10 +20,10 @@ Melbourne site.
 
 = Links =
 
-* [https://trello.com/b/IMJ3rWZX/social-identity-mapping-tool Trello Page]
+* [http://healthhack.com.au/ Health Hack]
 * [https://github.com/Turning-Point/Social-Identity-Mapping-Tool Github Project Page]
 * [https://github.com/Turning-Point/Social-Identity-Mapping-Tool/wiki Githib Wiki] ''(This page)''
-* [http://healthhack.com.au/ Health Hack]
+* [https://trello.com/b/IMJ3rWZX/social-identity-mapping-tool Trello Page]
 
 = Project =
 
@@ -61,9 +62,9 @@ method can simplify an often complex reality enabling people to
 better understand how their substance use impacts their social
 lives and vice versa.
 
-In the longer term, we would like to develop a prototype of an
-interactive digital visual platform that allows people to audit,
-visualise and map their social relationships and substance use.
+In the longer term, we would like to develop an interactive
+digital visual platform that allows people to audit, visualise
+and map their social relationships and substance use.
 
 While primarily this will be a tool to assist people to account
 for the way social and environmental contexts affect their lives
@@ -78,7 +79,7 @@ setting, this intervention could be adapted to apply to any
 range of risky behaviours for use by clinicians and consumers
 alike (smoking, gambling etc.).
 
-== Health Hack work ==
+= Health Hack work =
 
 At Health Hack this year, we are developing an open-source
 web-based prototype of this tool.  While developing a working
@@ -92,10 +93,10 @@ wellbeing, while simultaneously leading to improvements in
 understanding about the link between social connectedness,
 problematic substance use and health and wellbeing.
 
-= Stuff parked here =
+= Stuff parked here temporarily =
 
-''Cut from Ramez's proposal, probably not really needed within
-the modest scope of this wiki page.''
+''Cut from Ramez's proposal, probably not really needed within''
+''the modest scope of this wiki page.''
 
 We eagerly look forward to the opportunity to pursue this new
 e-health and research platform.  In particular,
